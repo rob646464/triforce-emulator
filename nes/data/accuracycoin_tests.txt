@@ -1,0 +1,152 @@
+0 0405 ROM is not writable
+0 0403 RAM Mirroring
+0 044D PC Wraparound
+0 0474 The Decimal Flag
+0 0475 The B Flag
+0 0406 Dummy read cycles
+0 0407 Dummy write cycles
+0 0408 Open Bus
+0 047D All NOP instructions
+1 046E Absolute Indexed
+1 046F Zero Page Indexed
+1 0470 Indirect
+1 0471 Indirect, X
+1 0472 Indirect, Y
+1 0473 Relative
+2 0409 $03   SLO
+2 040A $07   SLO
+2 040B $0F   SLO
+2 040C $13   SLO
+2 040D $17   SLO
+2 040E $1B   SLO
+2 040F $1F   SLO
+3 0419 $23   RLA
+3 041A $27   RLA
+3 041B $2F   RLA
+3 041C $33   RLA
+3 041D $37   RLA
+3 041E $3B   RLA
+3 041F $3F   RLA
+4 0420 $43   SRE
+4 047F $47   SRE
+4 0422 $4F   SRE
+4 0423 $53   SRE
+4 0424 $57   SRE
+4 0425 $5B   SRE
+4 0426 $5F   SRE
+5 0427 $63   RRA
+5 0428 $67   RRA
+5 0429 $6F   RRA
+5 042A $73   RRA
+5 042B $77   RRA
+5 042C $7B   RRA
+5 042D $7F   RRA
+6 042E $83   SAX
+6 042F $87   SAX
+6 0430 $8F   SAX
+6 0431 $97   SAX
+6 0432 $A3   LAX
+6 0433 $A7   LAX
+6 0434 $AF   LAX
+6 0435 $B3   LAX
+6 0436 $B7   LAX
+6 0437 $BF   LAX
+7 0438 $C3   DCP
+7 0439 $C7   DCP
+7 043A $CF   DCP
+7 043B $D3   DCP
+7 043C $D7   DCP
+7 043D $DB   DCP
+7 043E $DF   DCP
+8 043F $E3   ISC
+8 0440 $E7   ISC
+8 0441 $EF   ISC
+8 0442 $F3   ISC
+8 0443 $F7   ISC
+8 0444 $FB   ISC
+8 0445 $FF   ISC
+9 0446 $93   SHA
+9 0447 $9F   SHA
+9 0448 $9B   SHS
+9 0449 $9C   SHY
+9 044A $9E   SHX
+9 044B $BB   LAE
+10 0410 $0B   ANC
+10 0411 $2B   ANC
+10 0412 $4B   ASR
+10 0413 $6B   ARR
+10 0414 $8B   ANE
+10 0415 $AB   LXA
+10 0416 $CB   AXS
+10 0417 $EB   SBC
+11 0461 Interrupt flag latency
+11 0462 NMI Overlap BRK
+11 0463 NMI Overlap IRQ
+12 046C DMA + Open Bus
+12 0488 DMA + $2002 Read
+12 044C DMA + $2007 Read
+12 044F DMA + $2007 Write
+12 045D DMA + $4015 Read
+12 045E DMA + $4016 Read
+12 046B DMC DMA Bus Conflicts
+12 0477 DMC DMA + OAM DMA
+12 0479 Explicit DMA Abort
+12 0478 Implicit DMA Abort
+13 0465 Length Counter
+13 0466 Length Table
+13 0467 Frame Counter IRQ
+13 0468 Frame Counter 4-step
+13 0469 Frame Counter 5-step
+13 046A Delta Modulation Channel
+13 045C APU Register Activation
+13 045F Controller Strobing
+13 047A Controller Clocking
+14 0460 Instruction Timing
+14 046D Implied Dummy Reads
+14 048B Branch Dummy Reads
+14 047C JSR Edge Cases
+14 0490 Internal Data Bus
+14 0496 DMA Landing on Write
+14 0497 DMC Reload Timing
+14 0498 DMC Playback Rate
+15 03FF PPU Reset Flag
+15 03FF CPU RAM
+15 03FF CPU Registers
+15 03FF PPU RAM
+15 03FF Palette RAM
+16 0485 CHR ROM is not writable
+16 0404 PPU Register Mirroring
+16 044E PPU Register Open Bus
+16 0476 PPU Read Buffer
+16 047E Palette RAM Quirks
+17 0450 VBlank beginning
+17 0451 VBlank end
+17 0452 NMI Control
+17 0453 NMI Timing
+17 0454 NMI Suppression
+17 0455 NMI at VBlank end
+17 0456 NMI disabled at VBlank
+18 0459 Sprite overflow behavior
+18 0457 Sprite 0 Hit behavior
+18 048D $2002 flag timing
+18 0489 Suddenly Resize Sprite
+18 0494 Misaligned OAM DMA
+18 0458 Arbitrary Sprite zero
+18 045A Misaligned OAM behavior
+18 047B OAM Corruption
+19 0482 t Register Quirks
+19 045B Address $2004 behavior
+19 0480 INC $4014
+19 0486 Rendering Flag Behavior
+19 048A $2007 read w/ rendering
+19 048C $2004 Stress Test
+19 048E $2007 Stress Test
+20 0481 Attributes As Tiles
+20 0483 Stale BG Shift Registers
+20 0487 BG Serial In
+20 0491 ALE + Read
+20 0492 Hybrid Addresses
+21 0484 Sprites On Scanline 0
+21 048F Stale Sprite Shift Regs
+21 0493 Frozen OAM2 Increment
+21 0495 Misaligned OAM2 Address

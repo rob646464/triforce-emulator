@@ -1,0 +1,35 @@
+80a130db17754fb5 69448bcaa86b8a46    743 fps  Super Mario World (USA).sfc
+0609a4d17795a6c6 09265ce65ba50491    507 fps  Mega Man X2 (USA).sfc
+1f174e1be44bb28b 4dc50218e6b6cdc4    394 fps  Super Mario RPG - Legend of the Seven Stars (USA).sfc
+be49cdd8e6232135 21fb292f4ae66369    473 fps  Star Fox (USA).sfc
+a9bc7fa1c00cd232 ebf6d2b8d8788985    604 fps  Donkey Kong Country (USA) (Rev 2).sfc
+75177599c639bfa5 eda18d87a7387b48    834 fps  Super Mario Kart (USA).sfc
+878950c6b794b957 e7b2c23d8720bfa7    745 fps  F-Zero (USA).sfc
+ae1d494f6c483b61 bdbd702526814912    826 fps  Legend of Zelda, The - A Link to the Past (USA).sfc
+a9bf8346a344a80d 3cabaa2455f0adfd    874 fps  Super Metroid (Japan, USA) (En,Ja).sfc
+06189717239d5184 ff3f0627567dd8ef    715 fps  Chrono Trigger (USA).sfc
+13a8b670358e61cb 13a047f9f7d31194    653 fps  Star Ocean (Japan).sfc
+b68110a39ec5708f 07ef04d119abe00d    816 fps  Street Fighter Alpha 2 (USA).sfc
+579fe184b123ebe3 642c421bdb62ed2f    484 fps  Super Mario World 2 - Yoshi's Island (USA).sfc
+a1537a392689220f 38e1982bcb1b3b3f    390 fps  Kirby Super Star (USA).sfc
+7017e8fd83fa8078 f4ce975240eae958    840 fps  Contra III - The Alien Wars (USA).sfc
+e0da7eb7e6415826 8dcb42ea79e14313    786 fps  Super Castlevania IV (USA).sfc
+21698dd5d5bce25d 58a9ca8eb96c6be2    676 fps  Final Fantasy III (USA).sfc
+7717d63178bdee39 f3daf37b9b5fb93a    901 fps  Pilotwings (USA).sfc
+3687f4fc8c827779 8c55d63ce4c84faa    682 fps  Tales of Phantasia (Japan).sfc
+bbe3200738eece5e 3a93356cc31ba6a2    618 fps  Jurassic Park (USA).sfc
+03c41ac2732a456d d322650553c8bfff   1556 fps  Super Power League 4 (Japan).sfc
+0acb355b625301db 58188bbf7e029355    802 fps  Kishin Douji Zenki - Battle Raiden (Japan).sfc
+69a6a4c26ec3f108 20da6ca516c19bef    501 fps  Doom (USA).sfc
+d4af95e7dbbc3160 be21ecd3a0cb44a7    675 fps  Donkey Kong Country 2 - Diddy's Kong Quest (Europe) (En,Fr) (Rev 1).sfc
+b07e445a8e1f0885 6db04645cc204343    668 fps  Secret of Mana (USA).sfc
+cac40aeb937de119 d272457f0a2bd71c    899 fps  Bishoujo Senshi Sailor Moon S - Jougai Rantou! Shuyaku Soudatsusen (Japan).sfc
+5b3ad8d11a69d152 fed151487a1ac1da    484 fps  Kirby's Dream Land 3 (USA).sfc
+7f3d37a276569592 2b8c9d6276c399f2    711 fps  Actraiser 2 (USA).sfc
+c76d20f6e1faf216 fdbc224c4cf94ec9   1100 fps  SNSP Aging Ver 1.02 (Japan) (En).sfc
+5ea9f797bbc449d8 f5bdd5c6f558db59   1074 fps  Super Famicom Aging Program Ver. 1.00 (Japan) (En).sfc
+7ff1a82e204fb79c b3feeb1f0fa8055f    922 fps  SNES Burn-in Test Cartridge (USA) (Rev D).sfc
+b36731180e449789 a4fa3222492c5b97    795 fps  Mega Man X3 (USA).sfc
+df43fe82f524eee2 80760d66abad638c    970 fps  Dungeon Master (USA).sfc
+42cf550ebb2068f5 9745b5cfc1142b66   1261 fps  Suzuka 8 Hours (USA).sfc
+total 10.98 s

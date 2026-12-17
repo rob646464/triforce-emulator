@@ -1,0 +1,25 @@
+build/
+roms/
+bios/
+saves/
+hwtests/
+third_party/
+# never commit game, BIOS or chip program images
+*.nes
+*.fds
+*.sfc
+*.smc
+*.bs
+*.gb
+*.gbc
+*.z64
+*.rom
+*.bin
+*.sav
+*.state*
+*.exe
+*.ini
+*.crc.cache
+__pycache__/
+*.profraw
+*.ppm
